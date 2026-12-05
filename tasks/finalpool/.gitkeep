@@ -1,0 +1,4 @@
+# finalpool
+# Implemented tasks collected from the Task Tracker are placed here under tasks/finalpool.
+# Currently no tasks satisfy the requirements (task_config.json with needed_mcp_servers and
+# needed_local_tools containing claim_done, plus required docs/evaluation/preprocess files).
